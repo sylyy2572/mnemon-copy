@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-11-23T15:48:48.918Z",
+  "exportedAt": "2026-11-30T07:28:26.141Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.53"
+    "pluginVersion": "0.5.57"
   },
   "components": [
     "runtime",
@@ -21,9 +21,9 @@
     },
     {
       "component": "documents",
-      "files": 4,
-      "bytes": 20428,
-      "items": 3
+      "files": 20,
+      "bytes": 122398,
+      "items": 19
     },
     {
       "component": "memory-spaces",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-11-23T15:48:48.918Z",
+    "pushedAt": "2026-11-30T07:28:26.141Z",
     "machine": {
       "id": "3091c5ba-c9c6-4969-8dab-118e1d45f754",
       "label": "jiekelidabaodeMacBook-Pro.local",

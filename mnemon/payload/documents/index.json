@@ -19,7 +19,7 @@
       ],
       "createdAt": "2026-11-23T14:52:30.576Z",
       "updatedAt": "2026-11-23T14:52:30.576Z",
-      "lastAccessedAt": "2026-11-23T15:46:56.999Z",
+      "lastAccessedAt": "2026-11-30T06:41:10.092Z",
       "revision": 1,
       "contentHash": "ce3deb1c38278342f65b0b9721b3e204c6597446ddf6f53c09a5ce1e6850e170",
       "sizeBytes": 6031,
@@ -41,7 +41,7 @@
       ],
       "createdAt": "2026-11-23T15:33:36.717Z",
       "updatedAt": "2026-11-23T15:33:36.717Z",
-      "lastAccessedAt": "2026-11-23T15:46:56.999Z",
+      "lastAccessedAt": "2026-11-30T06:41:10.092Z",
       "revision": 1,
       "contentHash": "021fbccbaed09622be86fc17b2931b38e63ee27b4a5f4a187dfaad8a98ddf318",
       "sizeBytes": 6221,
@@ -63,10 +63,334 @@
       ],
       "createdAt": "2026-11-23T15:47:03.072Z",
       "updatedAt": "2026-11-23T15:47:03.072Z",
-      "lastAccessedAt": "2026-11-23T15:47:03.072Z",
+      "lastAccessedAt": "2026-11-30T06:52:05.774Z",
       "revision": 1,
       "contentHash": "786cb887421ebca301e340f62e6bf1b7eb6d5b19663f57d9084a1550f0f9f7e8",
       "sizeBytes": 4926,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7e9d197e-5dc5-4ded-a0b4-30bf32a04f94",
+      "title": "Mnemon Git 同步（GitHub 备份）机制核对：载荷结构、内容与按工作区同步纠正",
+      "description": "源码核对 DSH 记忆系统 Git 同步：GitHub 上 Mnemon Pack 的 manifest/checksums/payload 结构与内容、隐私边界、本地 state/sync 目录，并纠正“所有工作区合并成一份备份”的误解（实为按工作区各自导出）。承接 cb6bd015/466ab95d/6ace19f3。",
+      "status": "active",
+      "filename": "mnemon-git-github-7e9d197e.md",
+      "relativePath": "documents/active/mnemon-git-github-7e9d197e.md",
+      "sourcePaths": [
+        "dsh-mnemon/lib/index.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-7d8f3e2e-871c-4dc9-9bbe-93a101c61480"
+      ],
+      "createdAt": "2026-11-24T01:45:51.680Z",
+      "updatedAt": "2026-11-24T01:45:51.680Z",
+      "lastAccessedAt": "2026-11-30T05:13:17.504Z",
+      "revision": 1,
+      "contentHash": "04730ba4ce1cf1c13d9432e555517c774325246761b352aad466f40f7ff0d1f8",
+      "sizeBytes": 6322,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b553b0e5-3f64-45bc-ae02-dbf64eaade40",
+      "title": "在 DSH 中安装并使用 ppt-master skill（macOS Desktop，含路径与验证）",
+      "description": "记录 hugohe3/ppt-master 作为 DSH agent skill 的完整安装过程：DSH skill 发现目录、软链接方式、Python 依赖与可选渲染器、验证命令、日常用法与更新方法。环境为 macOS Desktop profile，Python 3.13.9（anaconda）。",
+      "status": "active",
+      "filename": "dsh-ppt-master-skill-macos-desktop-b553b0e5.md",
+      "relativePath": "documents/active/dsh-ppt-master-skill-macos-desktop-b553b0e5.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-40a42ae0-f25e-42b8-8926-fda2718d8edb"
+      ],
+      "createdAt": "2026-11-24T02:39:14.699Z",
+      "updatedAt": "2026-11-24T02:39:14.699Z",
+      "lastAccessedAt": "2026-11-30T06:52:05.774Z",
+      "revision": 1,
+      "contentHash": "d81358b7ba8ad15e57974e627ecac05ce58221a8ea6c09b55dfaf97ba5a97d04",
+      "sizeBytes": 4782,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "28e58190-986b-4813-9090-3445db8928c5",
+      "title": "ppt-master 最终落位：~/.agents 下的真实目录（与 mattpocock-skills 平级）",
+      "description": "ppt-master skill 最终落位为 ~/.agents/ppt-master 真实目录，与 mattpocock-skills 平级；含兼容软链接与 DSH 发现入口。",
+      "status": "active",
+      "filename": "ppt-master-agents-mattpocock-skills-28e58190.md",
+      "relativePath": "documents/active/ppt-master-agents-mattpocock-skills-28e58190.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-e2b9351d-099e-438e-8aa2-127507b57bdd"
+      ],
+      "createdAt": "2026-11-24T02:45:35.209Z",
+      "updatedAt": "2026-11-24T02:45:35.209Z",
+      "lastAccessedAt": "2026-11-30T06:52:05.774Z",
+      "revision": 1,
+      "contentHash": "b10016b817d484b62a01842cc8477a13d22232f66c7f2f78350cf1891ac547ef",
+      "sizeBytes": 3227,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "59d49629-eea7-4d38-82a8-777871bf7654",
+      "title": "dsh-connect-workbuddy issue #292 倍率显示调查：同名孪生模型与双通道目录合并",
+      "description": "核查 GitHub issue #292（国际版 Deepseek-V4.1-Flash 显示 x0.00 vs 官方 App 0.11x）的结论：并非算错价，而是 CLI/App 双通道返回同名不同 id 的孪生模型；含本机插件代码证据、判据与给作者的回复建议。",
+      "status": "active",
+      "filename": "dsh-connect-workbuddy-issue-292-59d49629.md",
+      "relativePath": "documents/active/dsh-connect-workbuddy-issue-292-59d49629.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-ad11ae7d-ed31-4c6c-898f-265a1e9d24b9"
+      ],
+      "createdAt": "2026-11-24T07:02:00.747Z",
+      "updatedAt": "2026-11-24T07:02:00.747Z",
+      "lastAccessedAt": "2026-11-29T15:00:36.617Z",
+      "revision": 1,
+      "contentHash": "2d212a0796f7bb7c343c7177dd3519f3f3a280cee5875b398eecfdbdd939d1fc",
+      "sizeBytes": 5048,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "59da415d-7bf0-4ced-8137-824fd458b49c",
+      "title": "dsh-connect-workbuddy 同名孪生补充：判据确认、#280 始末与 0.00/0.03 扣费真相",
+      "description": "issue #292 的后续确认（两行同名、拒绝 off 徽章、无降级提示）、#280 始末（加模型 id 后缀被撤回）、以及 x0.00/x0.03 实际扣费的更正结论。相关主文档 59d49629-eea7-4d38-82a8-777871bf7654。",
+      "status": "active",
+      "filename": "dsh-connect-workbuddy-280-0-00-0-03-59da415d.md",
+      "relativePath": "documents/active/dsh-connect-workbuddy-280-0-00-0-03-59da415d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-dec9b514-2ad4-486f-8863-3b79d5ac1603"
+      ],
+      "createdAt": "2026-11-24T07:40:05.840Z",
+      "updatedAt": "2026-11-24T07:40:05.840Z",
+      "lastAccessedAt": "2026-11-24T07:40:05.840Z",
+      "revision": 1,
+      "contentHash": "c5fa23680ea3760b3d510f8b3c3514f78d5d30cb681e4ce94f9bfc2e882dd7e7",
+      "sizeBytes": 5059,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6b9e8dcd-4f4e-4874-8f88-d8926b42de75",
+      "title": "在 DSH 中接入 Scrapling：MCP 路径与脚本路径（实测结论）",
+      "description": "Scrapling 接入 DSH 的两条路径（MCP 工具 vs bash 脚本）、实测踩坑（patchright chromium、schema token 开销）、JS 渲染页面抓取与 Spider 抓全站的验证结果。",
+      "status": "active",
+      "filename": "dsh-scrapling-mcp-6b9e8dcd.md",
+      "relativePath": "documents/active/dsh-scrapling-mcp-6b9e8dcd.md",
+      "sourcePaths": [
+        "scrapling-demo/spider_demo.py",
+        "scrapling-demo/quotes.csv"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-aed7c94d-732b-46e7-8fdf-8ac21ee75201"
+      ],
+      "createdAt": "2026-11-27T14:20:44.739Z",
+      "updatedAt": "2026-11-27T14:20:44.739Z",
+      "lastAccessedAt": "2026-11-30T07:10:21.525Z",
+      "revision": 1,
+      "contentHash": "539ffc9bfa7782b8438d8fc93dd6fcffe6f7d11234a50d4000dfe873857d9d79",
+      "sizeBytes": 4770,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1841cd85-064a-4460-a822-48fb8817d3d1",
+      "title": "能否删除 Trae / WorkBuddy 桌面 App：dsh-connect 插件的登录态与设备身份依赖调查",
+      "description": "调查结论：两个插件本质是借用本机登录凭据+设备身份直连云端的桥；Trae 是硬依赖不能删，WorkBuddy 因支持浏览器登录+自维护设备盐文件可脱离 App。含源码证据、本机状态与实操建议。",
+      "status": "active",
+      "filename": "trae-workbuddy-app-dsh-connect-1841cd85.md",
+      "relativePath": "documents/active/trae-workbuddy-app-dsh-connect-1841cd85.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-1a69cd9b-ef58-4057-a003-da02b5ec8ee0"
+      ],
+      "createdAt": "2026-11-29T15:01:11.455Z",
+      "updatedAt": "2026-11-29T15:01:11.455Z",
+      "lastAccessedAt": "2026-11-29T16:26:08.209Z",
+      "revision": 1,
+      "contentHash": "3b1e4ddd4e8a06b94d1218005a1fad4c7ceffef2a6ae7c6a5b94dcdbb62c445c",
+      "sizeBytes": 5680,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fb5b5522-3b44-4850-b0c0-9ea7ec930e43",
+      "title": "Scrapling 浏览器抓取慢的根因与解法：disable_resources（78s→2s）",
+      "description": "Scrapling MCP 浏览器工具 78 秒超时的根因是加载外部资源，加 disable_resources:true 后降到 1–2.4 秒；含 browser_open 设参限制、冷启动重试、启动超时参数位置与连接器注册/撤销方式等实测结论。",
+      "status": "active",
+      "filename": "scrapling-disable-resources-78s-2s-fb5b5522.md",
+      "relativePath": "documents/active/scrapling-disable-resources-78s-2s-fb5b5522.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-ba189fb1-7988-4418-a7dc-0fce997a3ec8"
+      ],
+      "createdAt": "2026-11-29T15:34:20.712Z",
+      "updatedAt": "2026-11-29T15:34:20.712Z",
+      "lastAccessedAt": "2026-11-30T07:10:21.525Z",
+      "revision": 1,
+      "contentHash": "dc1327393a3869c7f454f4fbc468f2bb0fa6b3967545f88e3ea0b8e25b3a3841",
+      "sizeBytes": 4498,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "42958a3c-e5bd-446e-a00a-2dcf2095c08a",
+      "title": "Scrapling 磁盘占用审计与冗余 Chromium 安全删除（实测）",
+      "description": "Scrapling 占用 1.5G 的构成（venv/patchright/playwright 双套 Chromium）、识别运行时真正使用的构建、改名验证后删除冗余构建释放 572MB 的流程，以及 browser_network_requests 抓后端 API 的实战验证。",
+      "status": "active",
+      "filename": "scrapling-chromium-42958a3c.md",
+      "relativePath": "documents/active/scrapling-chromium-42958a3c.md",
+      "sourcePaths": [
+        "scrapling-lab/demo_spider.py",
+        "scrapling-lab/books.csv"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-88bb9168-220c-41bf-9eed-f59db6510c9b"
+      ],
+      "createdAt": "2026-11-29T15:46:25.268Z",
+      "updatedAt": "2026-11-29T15:46:25.268Z",
+      "lastAccessedAt": "2026-11-30T07:10:21.525Z",
+      "revision": 1,
+      "contentHash": "26239e787aeba381f02210f4463542764ac1c41a5dcbaa8e4e681de57a9da306",
+      "sizeBytes": 4987,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "eb1dda53-e645-432c-bccd-042de8f4d27f",
+      "title": "Scrapling 实战边界：哪些站点能抓、是否需要登录、登录态如何复用（10 站点实测）",
+      "description": "10 个真实站点实测：哪些公开可抓（豆瓣/当当/天气网/什么值得买）、哪些被强风控拦截（京东/淘宝/闲鱼）、登录态 save_state→load_state 跨会话复用验证，以及 CDP 连本机 Chrome 免密方案与风险。",
+      "status": "active",
+      "filename": "scrapling-10-eb1dda53.md",
+      "relativePath": "documents/active/scrapling-10-eb1dda53.md",
+      "sourcePaths": [
+        "scrapling-lab/books.csv",
+        "scrapling-lab/demo_spider.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-4734d930-6b53-4423-b9fa-3e1f1508b83f"
+      ],
+      "createdAt": "2026-11-29T15:55:58.462Z",
+      "updatedAt": "2026-11-29T15:55:58.462Z",
+      "lastAccessedAt": "2026-11-29T15:55:58.462Z",
+      "revision": 1,
+      "contentHash": "aef6a4af4daa29f105f4af8a78cb133ebe9f58b55d7c47dc90a5bec5d7898967",
+      "sizeBytes": 6403,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "be0158ce-9bfa-4248-91e1-bb8d5ffa2b49",
+      "title": "在 DSH 中触发 @tt-a1i/archify-dsh（archify skill）创作交互式架构图",
+      "description": "调查结论：archify-dsh 是 Skill-only bundle，挂载 filesystem skill provider 暴露内置 Archify 3.3.0 的 archify skill；记录在 desktop profile 的安装路径、触发/调用方式、支持图类型与生成文件的注意点。",
+      "status": "active",
+      "filename": "dsh-tt-a1i-archify-dsh-archify-skill-be0158ce.md",
+      "relativePath": "documents/active/dsh-tt-a1i-archify-dsh-archify-skill-be0158ce.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-747de6dd-3315-4a46-a046-1de1a8a5ffa9"
+      ],
+      "createdAt": "2026-11-29T16:26:26.425Z",
+      "updatedAt": "2026-11-29T16:26:26.425Z",
+      "lastAccessedAt": "2026-11-30T07:04:33.255Z",
+      "revision": 1,
+      "contentHash": "c7499dbed868b9235fc4e9239242069f1eb6f391829a9bdadfbd494747a07dcb",
+      "sizeBytes": 3885,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5f7f5b8a-1c70-46a8-8051-6d44a48f2bc1",
+      "title": "Mnemon 记忆空间为空的原因与“嵌入配置”开关语义（含一次写入/召回实测）",
+      "description": "核对“由 DSH 管理嵌入配置”(embeddingManaged) 的真实作用、解释“嵌入模型不可用·已嵌入 0/0”，并定位三个记忆空间 0 insights 的原因（主动记录是提示而非后台任务）；附实测：写入一条后 totalInsights 0→1、无向量仍可关键词召回。承接 cb6bd015 / 6ace19f3。",
+      "status": "active",
+      "filename": "mnemon-5f7f5b8a.md",
+      "relativePath": "documents/active/mnemon-5f7f5b8a.md",
+      "sourcePaths": [
+        "dsh-mnemon/lib/client.js",
+        "dsh-mnemon/lib/index.js",
+        "dsh-mnemon-strategy-auto-capture/lib/index.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d3142935-f17b-41e4-8892-d2f53674bdc6"
+      ],
+      "createdAt": "2026-11-30T05:13:32.528Z",
+      "updatedAt": "2026-11-30T05:13:32.528Z",
+      "lastAccessedAt": "2026-11-30T06:41:10.092Z",
+      "revision": 1,
+      "contentHash": "9e87b65e6528f8234e9da693ad966629d3ca8b4f1a2e086d28699dd1482dc63f",
+      "sizeBytes": 7065,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cd0f055f-9f61-4aba-8584-e83a24a3409e",
+      "title": "整理 ~/.agents/skills：mattpocock 精选 15 个 + ECC 2 个（含调用机制与上下文开销）",
+      "description": "记录在 ~/.agents/skills 精简/重装 agent skills 的结果：删 27 个 mattpocock 符号链接后精选恢复 15 个、新增 ECC 的 search-first 与 verification-loop，含路径、源仓库、备份、model-invoked vs user-invoked 机制、推荐流程与上下文开销提醒。",
+      "status": "active",
+      "filename": "agents-skills-mattpocock-15-ecc-2-cd0f055f.md",
+      "relativePath": "documents/active/agents-skills-mattpocock-15-ecc-2-cd0f055f.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-2e4cf92a-8c9a-4b5a-aade-6e24878e6ff1"
+      ],
+      "createdAt": "2026-11-30T06:52:32.767Z",
+      "updatedAt": "2026-11-30T06:52:32.767Z",
+      "lastAccessedAt": "2026-11-30T06:52:32.767Z",
+      "revision": 1,
+      "contentHash": "16d9557f6aed74e1165475e2fee50e175cce8dca90461b9848f99c652fce1137",
+      "sizeBytes": 6167,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e362ceb9-cbc4-47aa-b4bd-da7d52cfc486",
+      "title": "把 Scrapling 从 dsh-mcp-connector 迁到 dsh-mcp-manager-plus（实测流程与坑）",
+      "description": "MCP server 从 connector 迁移到 mcp-manager-plus 的完整流程：serverName 全局唯一导致的先删后加顺序、plus 的 patch 行格式与 HTTP 接口、connector 卸载与残留清理、最终验证结果。",
+      "status": "active",
+      "filename": "scrapling-dsh-mcp-connector-dsh-mcp-manager-plus-e362ceb9.md",
+      "relativePath": "documents/active/scrapling-dsh-mcp-connector-dsh-mcp-manager-plus-e362ceb9.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/package.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-aa9dc1bb-40c8-4861-af64-ac6ecbc8f205"
+      ],
+      "createdAt": "2026-11-30T07:05:11.698Z",
+      "updatedAt": "2026-11-30T07:05:11.698Z",
+      "lastAccessedAt": "2026-11-30T07:10:21.525Z",
+      "revision": 1,
+      "contentHash": "4417b11b94e37c4a78e7ab3b3dedb598ce75f40b5922e2c72931c34e7b28c6b9",
+      "sizeBytes": 6172,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "789cb7d7-9212-4491-8b11-3168de7fbb0b",
+      "title": "Scrapling MCP 工具逐项验证与参数陷阱（disable_resources 实测修正）",
+      "description": "迁移到 mcp-manager-plus 后对 17 个 mcp__scrapling__* 工具的逐项实测结果、browser_actions/browser_extract 的参数陷阱，以及用对照实验推翻“disable_resources 78s→2s / browser_fetch 不支持该参数”这一旧结论的修正记录。",
+      "status": "active",
+      "filename": "scrapling-mcp-disable-resources-789cb7d7.md",
+      "relativePath": "documents/active/scrapling-mcp-disable-resources-789cb7d7.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9fff0600-e9d3-4262-b910-e3a0b34edaf4"
+      ],
+      "createdAt": "2026-11-30T07:11:01.147Z",
+      "updatedAt": "2026-11-30T07:11:01.147Z",
+      "lastAccessedAt": "2026-11-30T07:11:01.147Z",
+      "revision": 1,
+      "contentHash": "6e01058de515509de77e9099cd3876a03bf9d1f5fe6ff88f336c78d4c4364f80",
+      "sizeBytes": 5086,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3447dcc3-d475-4e28-aa3f-6f15f3af20bc",
+      "title": "CRT（跨域重建 Transformer）论文解析与可落地的研究方向候选",
+      "description": "导师指定的 TNNLS 论文 Cross Reconstruction Transformer 的方法/实验/代码结构解析，以及结合通信背景给出的 4 个候选研究方向与推荐组合（含本地论文与代码路径、arXiv 检索限流代价）。",
+      "status": "active",
+      "filename": "crt-transformer-3447dcc3.md",
+      "relativePath": "documents/active/crt-transformer-3447dcc3.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-169df203-3500-4013-9583-13c85ac99411"
+      ],
+      "createdAt": "2026-11-30T07:16:14.160Z",
+      "updatedAt": "2026-11-30T07:16:14.160Z",
+      "lastAccessedAt": "2026-11-30T07:16:14.160Z",
+      "revision": 1,
+      "contentHash": "1858916eeaa130b18d4323ecdcaf70ce453ea8af3841ee536a21682f55c4fe61",
+      "sizeBytes": 5576,
       "memoryBodyIds": []
     }
   ]
