@@ -24,6 +24,18 @@
         "label": "jiekelidabaodeMacBook-Pro.local",
         "at": "2026-11-23T14:52:30.589Z"
       }
+    },
+    {
+      "content": "记忆分层约定：跨项目通用的工具/环境配置类知识存到全局记忆空间（如「个人与通用」），不要写进单个项目的 MEMORY.md——项目目录可能只是临时测试用途。",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2026-12-04T14:04:04.392Z",
+      "updated_at": "2026-12-04T14:04:04.392Z",
+      "origin": {
+        "machine": "3091c5ba-c9c6-4969-8dab-118e1d45f754",
+        "label": "jiekelidabaodeMacBook-Pro.local",
+        "at": "2026-12-04T14:04:04.392Z"
+      }
     }
   ]
 }

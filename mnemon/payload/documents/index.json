@@ -84,7 +84,7 @@
       ],
       "createdAt": "2026-11-24T01:45:51.680Z",
       "updatedAt": "2026-11-24T01:45:51.680Z",
-      "lastAccessedAt": "2026-11-30T05:13:17.504Z",
+      "lastAccessedAt": "2026-12-04T15:04:53.136Z",
       "revision": 1,
       "contentHash": "04730ba4ce1cf1c13d9432e555517c774325246761b352aad466f40f7ff0d1f8",
       "sizeBytes": 6322,
@@ -103,7 +103,7 @@
       ],
       "createdAt": "2026-11-24T02:39:14.699Z",
       "updatedAt": "2026-11-24T02:39:14.699Z",
-      "lastAccessedAt": "2026-11-30T06:52:05.774Z",
+      "lastAccessedAt": "2026-12-02T16:53:43.253Z",
       "revision": 1,
       "contentHash": "d81358b7ba8ad15e57974e627ecac05ce58221a8ea6c09b55dfaf97ba5a97d04",
       "sizeBytes": 4782,
@@ -182,7 +182,7 @@
       ],
       "createdAt": "2026-11-27T14:20:44.739Z",
       "updatedAt": "2026-11-27T14:20:44.739Z",
-      "lastAccessedAt": "2026-11-30T07:10:21.525Z",
+      "lastAccessedAt": "2026-12-04T08:00:27.071Z",
       "revision": 1,
       "contentHash": "539ffc9bfa7782b8438d8fc93dd6fcffe6f7d11234a50d4000dfe873857d9d79",
       "sizeBytes": 4770,
@@ -201,7 +201,7 @@
       ],
       "createdAt": "2026-11-29T15:01:11.455Z",
       "updatedAt": "2026-11-29T15:01:11.455Z",
-      "lastAccessedAt": "2026-11-29T16:26:08.209Z",
+      "lastAccessedAt": "2026-12-04T14:19:19.913Z",
       "revision": 1,
       "contentHash": "3b1e4ddd4e8a06b94d1218005a1fad4c7ceffef2a6ae7c6a5b94dcdbb62c445c",
       "sizeBytes": 5680,
@@ -220,7 +220,7 @@
       ],
       "createdAt": "2026-11-29T15:34:20.712Z",
       "updatedAt": "2026-11-29T15:34:20.712Z",
-      "lastAccessedAt": "2026-11-30T07:10:21.525Z",
+      "lastAccessedAt": "2026-12-02T15:22:49.368Z",
       "revision": 1,
       "contentHash": "dc1327393a3869c7f454f4fbc468f2bb0fa6b3967545f88e3ea0b8e25b3a3841",
       "sizeBytes": 4498,
@@ -283,7 +283,7 @@
       ],
       "createdAt": "2026-11-29T16:26:26.425Z",
       "updatedAt": "2026-11-29T16:26:26.425Z",
-      "lastAccessedAt": "2026-11-30T07:04:33.255Z",
+      "lastAccessedAt": "2026-12-04T14:59:51.531Z",
       "revision": 1,
       "contentHash": "c7499dbed868b9235fc4e9239242069f1eb6f391829a9bdadfbd494747a07dcb",
       "sizeBytes": 3885,
@@ -325,7 +325,7 @@
       ],
       "createdAt": "2026-11-30T06:52:32.767Z",
       "updatedAt": "2026-11-30T06:52:32.767Z",
-      "lastAccessedAt": "2026-11-30T06:52:32.767Z",
+      "lastAccessedAt": "2026-12-05T12:27:45.404Z",
       "revision": 1,
       "contentHash": "16d9557f6aed74e1165475e2fee50e175cce8dca90461b9848f99c652fce1137",
       "sizeBytes": 6167,
@@ -347,7 +347,7 @@
       ],
       "createdAt": "2026-11-30T07:05:11.698Z",
       "updatedAt": "2026-11-30T07:05:11.698Z",
-      "lastAccessedAt": "2026-11-30T07:10:21.525Z",
+      "lastAccessedAt": "2026-12-04T14:59:51.531Z",
       "revision": 1,
       "contentHash": "4417b11b94e37c4a78e7ab3b3dedb598ce75f40b5922e2c72931c34e7b28c6b9",
       "sizeBytes": 6172,
@@ -387,10 +387,564 @@
       ],
       "createdAt": "2026-11-30T07:16:14.160Z",
       "updatedAt": "2026-11-30T07:16:14.160Z",
-      "lastAccessedAt": "2026-11-30T07:16:14.160Z",
+      "lastAccessedAt": "2026-11-30T14:36:07.498Z",
       "revision": 1,
       "contentHash": "1858916eeaa130b18d4323ecdcaf70ce453ea8af3841ee536a21682f55c4fe61",
       "sizeBytes": 5576,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d1eb38ab-18f1-4898-abc5-fb010b11b102",
+      "title": "研一选题调研：通信 KPI 时序诊断方向推荐与 43 篇论文导读（含课题组选题占位与数据集落点）",
+      "description": "为一通信工程背景研一学生做的选题调研结论：三位学长选题占位与空白分析、6 个推荐方向及推荐组合、43 篇 arXiv 论文的分组归档与阅读路线、Telco 赛题约束与课题组 netop-dataset 落点，附交付文件路径。",
+      "status": "active",
+      "filename": "kpi-43-d1eb38ab.md",
+      "relativePath": "documents/active/kpi-43-d1eb38ab.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-00ae674f-18ad-4966-be12-51b0c330e5e6"
+      ],
+      "createdAt": "2026-11-30T14:36:18.907Z",
+      "updatedAt": "2026-11-30T14:36:18.907Z",
+      "lastAccessedAt": "2026-11-30T14:36:18.907Z",
+      "revision": 1,
+      "contentHash": "ec50d35a175eac1375ac31f5f8e362f9920fb9bf61d4c0b977ec495e23a2a182",
+      "sizeBytes": 6850,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fe055048-5a0c-435e-a31d-9134220c2e9f",
+      "title": "DSH 液态玻璃（Liquid Glass）主题插件：可接入点调研与路线取舍",
+      "description": "为 DSH Web GUI 做 Liquid Glass 主题插件的调研结论：三条样式注入通路、稳定的 data-* 钩子与哈希类名风险、macOS 原生 vibrancy 现状、Electron/Chromium 版本对真折射的支持、iOS 27 Liquid Glass 官方改动事实、可复用开源实现，以及推荐技术路线（含待用户确认的选项）。",
+      "status": "active",
+      "filename": "dsh-liquid-glass-fe055048.md",
+      "relativePath": "documents/active/dsh-liquid-glass-fe055048.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-99602cd8-f770-4709-8cc1-2b912e249c96"
+      ],
+      "createdAt": "2026-12-02T15:27:52.350Z",
+      "updatedAt": "2026-12-02T15:27:52.350Z",
+      "lastAccessedAt": "2026-12-04T13:36:38.690Z",
+      "revision": 1,
+      "contentHash": "6a41f1701261cc7d064aa0c205520b2232bc4b719c549c8f2086e759eb73b217",
+      "sizeBytes": 6417,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "011de8dc-1f29-46be-a258-e3903cc89097",
+      "title": "DSH 插件安装后的彻底回滚清单（desktop profile 实测残留点）",
+      "description": "回滚一次 DSH 插件安装需要动到的全部位置与判定方法：profile package.json/pnpm-lock/符号链接/plugin-manager 日志/tmp，以及哪些\"命中字符串\"其实是噪音；附 cordis.patch.yml 被模型切换改写的排查结论。",
+      "status": "active",
+      "filename": "dsh-desktop-profile-011de8dc.md",
+      "relativePath": "documents/active/dsh-desktop-profile-011de8dc.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/package.json",
+        "~/.dsh/profiles/desktop/pnpm-lock.yaml",
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/.plugin-manager/logs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-88c4c7b7-362a-40b1-8a72-7ea9982a39db"
+      ],
+      "createdAt": "2026-12-02T16:53:57.982Z",
+      "updatedAt": "2026-12-02T16:53:57.982Z",
+      "lastAccessedAt": "2026-12-04T14:59:51.531Z",
+      "revision": 1,
+      "contentHash": "73d601e57eac43484c64697df105930f447258603b8cf2a64246a1b4fa1f63d4",
+      "sizeBytes": 5253,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c9dbd482-b000-439b-9f36-1c058a14395d",
+      "title": "DSH 搜索插件二选一：@liustack/modsearch vs dsh-free-search（本机实测对比与迁移注意）",
+      "description": "本机 desktop profile 下 @liustack/modsearch 与 dsh-free-search 的定位、引擎、上下文成本、共存机制（单一 searchProvider 接缝）对比，含推荐结论与迁移/卸载踩坑。",
+      "status": "active",
+      "filename": "dsh-liustack-modsearch-vs-dsh-free-search-c9dbd482.md",
+      "relativePath": "documents/active/dsh-liustack-modsearch-vs-dsh-free-search-c9dbd482.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/node_modules/@deepseek-ai/dsh/lib/index.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d8e23c21-f74e-4bda-a6e6-b3e4f53c10ea"
+      ],
+      "createdAt": "2026-12-04T06:31:59.189Z",
+      "updatedAt": "2026-12-04T06:31:59.189Z",
+      "lastAccessedAt": "2026-12-04T09:28:26.353Z",
+      "revision": 1,
+      "contentHash": "5c39b937a4d64974319fb20eb162246b38de5c1e100fa2161f90c647ff25c7e6",
+      "sizeBytes": 6084,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d461d2cc-0855-44a3-bd2d-8c9b06bef2cc",
+      "title": "desktop profile 搜索插件迁移执行记录：卸载 modsearch、free-search 定稿配置与引擎实测（2026-12）",
+      "description": "本机 desktop profile 已完成从 @liustack/modsearch 到 dsh-free-search 的搜索迁移：卸载方式与核验点、cordis.patch.yml 最终配置值、各引擎实测结果（bing zh-CN 返回 0 条、ddg 不可达、arxiv 429）、生效需重启的接缝限制与 read_page 功能损失。",
+      "status": "active",
+      "filename": "desktop-profile-modsearch-free-search-2026-12-d461d2cc.md",
+      "relativePath": "documents/active/desktop-profile-modsearch-free-search-2026-12-d461d2cc.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/package.json",
+        "~/.dsh/profiles/desktop/node_modules/dsh-free-search",
+        "~/.dsh/profiles/desktop/.plugin-manager/logs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2795ae36-1f12-45b4-a709-7ecf8a99338d"
+      ],
+      "createdAt": "2026-12-04T08:00:48.045Z",
+      "updatedAt": "2026-12-04T08:00:48.045Z",
+      "lastAccessedAt": "2026-12-04T14:19:19.913Z",
+      "revision": 1,
+      "contentHash": "ba3410265637fbfd38e6b0dcbca083021b144095fcd6689482180f5474ed1068",
+      "sizeBytes": 4865,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "176c81e9-2cd2-41ed-ace6-eecf9f4a1784",
+      "title": "free-search 第二轮调优：TUN fake-ip 抓取链、bingMarket 致 0 结果与引擎质量矩阵（2026-12-04 定稿配置）",
+      "description": "在 d461d2cc 迁移记录之上的第二轮复核与定稿：bingMarket=zh-CN 导致 Bing 恒 0 条的真因、TUN 模式 198.18.x.x fake-ip 触发 SSRF 拦截故需 allowFakeIpCidrs、九引擎质量矩阵（so360 为唯一可靠中文引擎）、DDG 反爬/baidu-html 封禁/searxng 全废的实测结论，以及 cordis.patch.yml 最终值与回退方式。",
+      "status": "active",
+      "filename": "free-search-tun-fake-ip-bingmarket-0-2026-12-04-176c81e9.md",
+      "relativePath": "documents/active/free-search-tun-fake-ip-bingmarket-0-2026-12-04-176c81e9.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-446794ea-35cb-494b-afb9-46759dece49c"
+      ],
+      "createdAt": "2026-12-04T08:22:32.652Z",
+      "updatedAt": "2026-12-04T08:22:32.652Z",
+      "lastAccessedAt": "2026-12-04T13:30:25.508Z",
+      "revision": 1,
+      "contentHash": "2d5e0043ff17465ebf21cc8f930ffc2f3f35939143bda428301a35b452e861f3",
+      "sizeBytes": 7196,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "94c22de1-f73a-419a-8bf1-d48a1a2f973b",
+      "title": "free-search 第三轮复核（2026-12-04 定稿）：so360 结论反转、链外引擎不执行的缺陷、代理分场景评估与 Scrapling 联动结论",
+      "description": "在 176c81e9 之上的第三轮实测复核：so360 稳定但链接加密不可引用故移除（推翻上轮\"唯一可靠中文引擎\"结论）、fallbackOrder 自定义时池内链外引擎永不执行、TUN 下 proxyFingerprint 恒空致 Firecrawl 冷却不重置、无代理场景不可验证故放弃 !!js 分场景配置、Scrapling 与 free-search 无联动接口且能力不互补、免费额度 key 推荐。",
+      "status": "active",
+      "filename": "free-search-2026-12-04-so360-scrapling-94c22de1.md",
+      "relativePath": "documents/active/free-search-2026-12-04-so360-scrapling-94c22de1.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/node_modules/dsh-free-search"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d9af97fa-15bf-494e-8f75-64e11a7b77b2"
+      ],
+      "createdAt": "2026-12-04T08:50:56.759Z",
+      "updatedAt": "2026-12-04T08:50:56.759Z",
+      "lastAccessedAt": "2026-12-04T13:30:25.508Z",
+      "revision": 1,
+      "contentHash": "0093be60f924dedbbd56547a6dddbb08ec194596ec3777e790ffa2a1a1e958b7",
+      "sizeBytes": 6681,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "53147c30-a161-4f1f-a755-00b00e26f39a",
+      "title": "free-search 第四轮复核（2026-12-04 重启后）：配置未漂移、12 项不变量复验、exa 免 key 路径静默丢弃 timeRange 的确证缺陷与备份去重结论",
+      "description": "在 94c22de1（第三轮）之上的重启后复核：cordis.patch.yml 未被重启覆盖（mtime 16:49、无 !!js 残留、provider=exa/bingMarket 空/7 引擎链同序）、TUN 与 198.18.0.0/15 fake-ip 放行仍必要（3gpp.org 与 arxiv 对照 BLOCKED/ALLOWED）、七引擎复测仅 ddg 反爬（HTTP 202 + result__a=0）、新确证缺陷 advanced_search(timeRange) 在 exa 免 key MCP 路径被静默丢弃而 tavily/keenable/parallel 正常传递、以及 .bak-* 备份的 md5 去重与可删/保留判定。",
+      "status": "active",
+      "filename": "free-search-2026-12-04-12-exa-key-timerange-53147c30.md",
+      "relativePath": "documents/active/free-search-2026-12-04-12-exa-key-timerange-53147c30.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/node_modules/dsh-free-search/lib/index.js",
+        "~/.dsh/profiles/desktop/package.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-312b3fd0-075b-42a2-9b33-b3547a7c65df"
+      ],
+      "createdAt": "2026-12-04T09:14:29.268Z",
+      "updatedAt": "2026-12-04T09:14:29.268Z",
+      "lastAccessedAt": "2026-12-05T03:23:32.742Z",
+      "revision": 1,
+      "contentHash": "2b06b828672e363c9b2379f73a0ec46195742fe0a90a055ab8f18ef9b2856276",
+      "sizeBytes": 8012,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9fdc369e-2107-4fb2-88f2-77d94b1628c0",
+      "title": "free-search 免 key 档时间过滤强度实测（2026-12-04）：exa 丢弃 timeRange、tavily 生效但无 published_date、parallel 仅 objective 软提示",
+      "description": "对 dsh-free-search 三个免 key 引擎（exa/tavily/parallel）的 advanced_search timeRange 是否真正生效做直连实测：exa 静默丢弃、tavily 参数改变结果集但不返回发布日期、parallel 只是拼进 objective 的软提示；给出「带时间过滤必须显式 engine=tavily」的行为约定与配 key 后的精确方案。修正 53147c30 中「parallel 正常传递 timeRange」的说法。",
+      "status": "active",
+      "filename": "free-search-key-2026-12-04-exa-timerange-tavily--9fdc369e.md",
+      "relativePath": "documents/active/free-search-key-2026-12-04-exa-timerange-tavily--9fdc369e.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/node_modules/dsh-free-search/lib/index.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-29618482-600e-41e7-8ea1-4e46185e2a6a"
+      ],
+      "createdAt": "2026-12-04T09:28:39.609Z",
+      "updatedAt": "2026-12-04T09:28:39.609Z",
+      "lastAccessedAt": "2026-12-05T03:23:32.742Z",
+      "revision": 1,
+      "contentHash": "c3608a3f1bb3675d639ee28842429c597fc3b576c0f05829f845106a04087373",
+      "sizeBytes": 5118,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "48d44f37-ea3d-4eda-af4b-058405f68c17",
+      "title": "macOS 信息（Messages）单会话卡顿的只读诊断手册：chat.db 健康检查、附件/缩略图缓存取证与分级处置（2026-12-04 实测）",
+      "description": "对本机 macOS 15.8.3 信息 App「进入某单会话卡顿」的纯只读排查：chat.db 完整性/索引验证、附件与 Live Photo 构成、Messages 缩略图缓存（Previews/*-preview.ktx）取证路径、sample 堆栈判读表，以及 0~3 级风险处置梯与明确禁止操作。",
+      "status": "active",
+      "filename": "macos-messages-chat-db-2026-12-04-48d44f37.md",
+      "relativePath": "documents/active/macos-messages-chat-db-2026-12-04-48d44f37.md",
+      "sourcePaths": [
+        "~/Library/Messages/chat.db",
+        "~/Library/Messages/Attachments",
+        "~/Library/Messages/Caches/Previews"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-84cf9526-7bed-447c-913c-d0e9faa7207e"
+      ],
+      "createdAt": "2026-12-04T09:29:26.850Z",
+      "updatedAt": "2026-12-04T09:29:26.850Z",
+      "lastAccessedAt": "2026-12-05T16:01:54.105Z",
+      "revision": 1,
+      "contentHash": "f9fe568922d3a384ec000dd4d7063b2bc86f456047c8c769190999ed8df1ff57",
+      "sizeBytes": 8621,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1cdbd1a3-ef8c-4a37-8b33-8c4589890582",
+      "title": "free-search 第五轮审计（2026-12-04 配 key 后）：三 key 生效、anysearch 402 额度耗尽、ddg 重试路径可用与 scrapling 分工定论",
+      "description": "配 key 后的 free-search 审计定稿：7 引擎配置未漂移、exa 时间过滤精确生效故无需指定 tavily、anysearch 匿名额度耗尽(402)、ddg 仅经插件 fetchHtmlWithRetry 可用而裸 curl 撞 CAPTCHA、arXiv/OpenAlex 429、scrapling 无检索能力但可绕反爬（知乎 403 壳→全文）、PDF 不解析，以及备份清理与保留口径。",
+      "status": "active",
+      "filename": "free-search-2026-12-04-key-key-anysearch-402-ddg-1cdbd1a3.md",
+      "relativePath": "documents/active/free-search-2026-12-04-key-key-anysearch-402-ddg-1cdbd1a3.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/.credentials.yaml",
+        "~/.dsh/profiles/desktop/node_modules/dsh-free-search/lib/index.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-605dafa7-dbde-4d0e-9f7f-b1a2ccb549af"
+      ],
+      "createdAt": "2026-12-04T13:22:29.620Z",
+      "updatedAt": "2026-12-04T13:22:29.620Z",
+      "lastAccessedAt": "2026-12-05T03:23:32.742Z",
+      "revision": 1,
+      "contentHash": "ea88161ff99cf96d2d602a957a32252294f4875743a10d76b3eca00bed918519",
+      "sizeBytes": 7563,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "68764b9b-774b-492a-bb2e-22ad9a6649cf",
+      "title": "free-search 第六轮定稿（2026-12-04）：移除 anysearch 后 6 引擎终态、配置不变量全通过、备份保留口径与 scrapling 分工落库",
+      "description": "free-search 第五轮审计后的决策执行结果：按用户\"按建议决策\"移除 anysearch（匿名额度 402）使引擎数由 7 降至 6，allowedEngines/fallbackOrder 同序、10 项不变量全通过、6 引擎实测 OK、凭据 4 refs/4 records 完好、备份文件保留与删除口径、scrapling 抗反爬分工写入记忆。冲突时以本文为准。",
+      "status": "active",
+      "filename": "free-search-2026-12-04-anysearch-6-scrapling-68764b9b.md",
+      "relativePath": "documents/active/free-search-2026-12-04-anysearch-6-scrapling-68764b9b.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/.credentials.yaml"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d6f41209-78e5-4476-8620-0243fb8f5005"
+      ],
+      "createdAt": "2026-12-04T13:30:42.893Z",
+      "updatedAt": "2026-12-04T13:30:42.893Z",
+      "lastAccessedAt": "2026-12-05T03:23:32.742Z",
+      "revision": 1,
+      "contentHash": "15b803b09be1bc6b4c1e4d592e205343be199edd7d15007aac39e250c19f540a",
+      "sizeBytes": 5838,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5ccfd82a-c5d6-4209-9bdf-2939123ce451",
+      "title": "macOS 信息（Messages）单会话卡死根因与 chat.db 孤儿记录安全清理实录（2026-12-04，含 hang 报告取证与触发器禁用流程）",
+      "description": "macOS 信息单会话卡死的 hang 报告取证与自触发预览循环根因，含 chat.db 孤儿记录删除的守卫清单、触发器私有函数禁用/重建流程、备份与验证基线的执行实录。",
+      "status": "active",
+      "filename": "macos-messages-chat-db-2026-12-04-hang-5ccfd82a.md",
+      "relativePath": "documents/active/macos-messages-chat-db-2026-12-04-hang-5ccfd82a.md",
+      "sourcePaths": [
+        "~/Library/Messages/chat.db",
+        "~/Library/Logs/DiagnosticReports/Messages_2026-12-04-173655_*.hang",
+        "~/Library/Logs/DiagnosticReports/Messages_2026-12-04-204550_*.hang",
+        "~/Library/Messages/Caches/Previews"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-4328073b-18c7-4b1c-b573-cbe2e7ec6a95"
+      ],
+      "createdAt": "2026-12-04T13:37:01.292Z",
+      "updatedAt": "2026-12-04T13:37:01.292Z",
+      "lastAccessedAt": "2026-12-04T15:04:53.136Z",
+      "revision": 1,
+      "contentHash": "1792561e6da8d5f44af8f8989f452aeb95591e33c3dae2c56279789d444695e8",
+      "sizeBytes": 9595,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8914e007-d7f6-4720-9515-0d39cde961b3",
+      "title": "macOS 信息卡顿终局取证：31 个 heic-sequence 实为动画贴纸 + transcoder 失败无限重试循环（实时 sample 定量，2026-12-04）",
+      "description": "更正前两份文档：chat 142 的 31 个 image/heic-sequence 实为 is_sticker=1 动画贴纸（10 种唯一内容）；实时 sample 显示主线程 96% 卡在 generateOOPPreview → transcoderPreviewGenerationFailed → 不写缓存 → 仍发通知 → invalidateLayout 的无限重试循环；方案 1 重建缓存已被证伪（仍仅 4 个 ktx）。含 2C/2D 处置代价与取证命令。",
+      "status": "active",
+      "filename": "macos-31-heic-sequence-transcoder-sample-2026-12-8914e007.md",
+      "relativePath": "documents/active/macos-31-heic-sequence-transcoder-sample-2026-12-8914e007.md",
+      "sourcePaths": [
+        "~/Library/Messages/chat.db",
+        "~/Library/Messages/Attachments",
+        "~/Library/Messages/Caches/Previews"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1b5af100-9fd7-4bc8-85c8-1bd315627e27"
+      ],
+      "createdAt": "2026-12-04T13:45:12.596Z",
+      "updatedAt": "2026-12-04T13:45:12.596Z",
+      "lastAccessedAt": "2026-12-04T14:30:08.079Z",
+      "revision": 1,
+      "contentHash": "e26a511ea2005e5a34acd477650c694176471572581860f6aca760ac5888fd4d",
+      "sizeBytes": 6984,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4f0f5e11-8383-41fd-ac6c-ec855f2132ca",
+      "title": "macOS 信息贴纸（heic-sequence）删除执行实录：iCloud 删除传播取证、事务内禁用同步触发器与回滚教训（2026-12-04）",
+      "description": "方案 2D 执行记录：为何 iPhone 上的聊天不能当备份（sync.db 5478 条远程记录、ck_sync_state 全为 1、add_to_sync_deleted_* 墓碑触发器）、32 个贴纸附件的守卫清单与事务内触发器禁用流程、一次因误加「孤儿消息」条件而回滚的教训，以及删除前后资源指标。",
+      "status": "active",
+      "filename": "macos-heic-sequence-icloud-2026-12-04-4f0f5e11.md",
+      "relativePath": "documents/active/macos-heic-sequence-icloud-2026-12-04-4f0f5e11.md",
+      "sourcePaths": [
+        "~/Library/Messages/chat.db",
+        "~/Library/Messages/Attachments",
+        "~/Library/Messages/Caches/Previews",
+        "~/Library/Messages/sync.db",
+        "~/Desktop/msg-stickers-removed-20261204",
+        "~/Desktop/msg-backup-20261204-213228"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-03de7236-6314-466d-b16d-162189599f2d"
+      ],
+      "createdAt": "2026-12-04T13:51:47.373Z",
+      "updatedAt": "2026-12-04T13:51:47.373Z",
+      "lastAccessedAt": "2026-12-04T15:04:53.136Z",
+      "revision": 1,
+      "contentHash": "9436eef0804dc692f7edb2bd666745f38b33f8421d5d5f1dd5dc4f810353cb0a",
+      "sizeBytes": 5662,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f220b34f-76df-454f-a3c0-97c65bef7d66",
+      "title": "macOS「iCloud 中的信息」是否启用的只读判定法，及 iMessage 多设备投递与 iCloud 同步的区别（2026-12-04 实测）",
+      "description": "在贴纸清理后回答「能不能点 iCloud 同步」：用 4 项只读证据（MESSAGES dataclass 无 Enabled/status、CloudKitMetaData 空、sync.db mtime 停滞、近 30 分钟日志只有 account-info）判定同步很可能未启用；并纠正「iPhone 与 Mac 是同一 iCloud 数据源」的旧前提，说明多设备记录靠 APNs 各自投递存储而非 iCloud 同步。",
+      "status": "active",
+      "filename": "macos-icloud-imessage-icloud-2026-12-04-f220b34f.md",
+      "relativePath": "documents/active/macos-icloud-imessage-icloud-2026-12-04-f220b34f.md",
+      "sourcePaths": [
+        "~/Library/Messages/sync.db",
+        "~/Library/Messages/CloudKitMetaData",
+        "~/Library/Preferences/MobileMeAccounts.plist",
+        "~/Library/Messages/chat.db",
+        "~/Desktop/msg-stickers-removed-20261204",
+        "~/Desktop/msg-backup-20261204-213228"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-45e78296-3603-4584-9fda-b0c4e2f26990"
+      ],
+      "createdAt": "2026-12-04T14:00:00.626Z",
+      "updatedAt": "2026-12-04T14:00:00.626Z",
+      "lastAccessedAt": "2026-12-04T14:00:00.626Z",
+      "revision": 1,
+      "contentHash": "0e5e2e3658783ef1c68e20bd049b297acc12c4828b80626cab664c1df91aea51",
+      "sizeBytes": 6048,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3466f644-8a13-4746-87b0-2f55a3d07d69",
+      "title": "macOS 全局残留审计（2026-12-04 实测）：判定口径、残留清单与 mv-备份式清理流程",
+      "description": "本机（macOS 15.8.3 / arm64）已卸载软件与 DSH 插件残留的全盘只读审计结论：四重判定口径与反向排除项、表一软件残留与表二插件残留的关键条目、以及\"先备份再 mv 不 rm\"的分步清理流程与待用户确认项。",
+      "status": "active",
+      "filename": "macos-2026-12-04-mv-3466f644.md",
+      "relativePath": "documents/active/macos-2026-12-04-mv-3466f644.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/package.json",
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/.dsh-market/state.json",
+        "~/Library/Application Support",
+        "~/Library/HTTPStorages"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9587b71e-6740-4acf-bf70-74955a8c3285"
+      ],
+      "createdAt": "2026-12-04T14:19:47.236Z",
+      "updatedAt": "2026-12-04T14:19:47.236Z",
+      "lastAccessedAt": "2026-12-05T16:11:11.311Z",
+      "revision": 1,
+      "contentHash": "c28dbca1a8868e9a6340517091e921b9a16950cdb5467a6353a7e06c88bb6ea6",
+      "sizeBytes": 9003,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b09bb15d-b6d0-40bd-a09c-507bbd160122",
+      "title": "macOS 磁盘回收执行记录（2026-12-04 第三轮）：可安全重建的缓存清单、MotionPro 孤儿链与\"不要删\"判据",
+      "description": "本机 macOS 一次实测磁盘清理的执行结果与判据：六类可安全删除/重建的用户级缓存（含实测体积）、MotionPro(Array Networks) 完整孤儿链与 sudo 卸载命令、ClashX 特权助手残留、以及按\"删了不可恢复/需重下\"理由明确保留的大项清单与待用户确认的两处重复安装。",
+      "status": "active",
+      "filename": "macos-2026-12-04-motionpro-b09bb15d.md",
+      "relativePath": "documents/active/macos-2026-12-04-motionpro-b09bb15d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-f6466e48-1c7d-4818-8090-37f05cf015fa"
+      ],
+      "createdAt": "2026-12-04T14:30:31.260Z",
+      "updatedAt": "2026-12-04T14:30:31.260Z",
+      "lastAccessedAt": "2026-12-05T16:11:11.311Z",
+      "revision": 1,
+      "contentHash": "1a56fcee3c518b735093cd75d7bb55ec0fea5bdf08dc6ae5b1abd3d518baf3fd",
+      "sizeBytes": 6759,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ead942c1-e620-4fe8-b40e-6fdc2b4bcf53",
+      "title": "macOS 磁盘回收执行记录（2026-12-04 第五、六轮）：updater 待装包版本比对判据、VSIX/日志/运行时缓存清理与 sudo 项已完成核实",
+      "description": "本机 macOS 清理第五、六轮实测：三类 updater pending 待装包的\"已装版本 vs 包内目标版本\"比对判据（含 update-info.json 取证）、VSCode CachedExtensionVSIXs 隐藏文件实测、MathWorks/Trae 日志、codex-runtimes 与微信废弃账号目录删除；并核实 MotionPro/ClashX/Autodesk 等 sudo 项早已完成，新增 Parallels Toolbox 特权助手孤儿项。",
+      "status": "active",
+      "filename": "macos-2026-12-04-updater-vsix-sudo-ead942c1.md",
+      "relativePath": "documents/active/macos-2026-12-04-updater-vsix-sudo-ead942c1.md",
+      "sourcePaths": [
+        "~/Library/Application Support/Caches/bilibili-updater/pending",
+        "~/Library/Application Support/Caches/baidunetdisk-updater/pending",
+        "~/Library/Application Support/Caches/quark-cloud-drive-updater/pending",
+        "~/Library/Application Support/QuarkCloudDrive/updates",
+        "~/Library/Application Support/Code/CachedExtensionVSIXs",
+        "~/Library/Application Support/MathWorks/ServiceHost/logs",
+        "~/Library/Application Support/Trae CN/logs",
+        "~/.cache/codex-runtimes",
+        "~/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f7397ee7-5ab4-4bca-a61e-b8267b8cf251"
+      ],
+      "createdAt": "2026-12-04T14:43:54.076Z",
+      "updatedAt": "2026-12-04T14:43:54.076Z",
+      "lastAccessedAt": "2026-12-05T16:11:11.311Z",
+      "revision": 1,
+      "contentHash": "114850408d61075466e4cd7a2760bb1833e7c3dd8fca6579909b7c71ce99c153",
+      "sizeBytes": 7625,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "85d94079-0255-4601-aabb-71e6c62c0f97",
+      "title": "彻底卸载 DSH 原生 bundle 插件（dsh-mobile-plugin 实测）：停用≠卸载、lockfile 与市场 state 的残留点",
+      "description": "以 dsh-mobile-plugin 0.5.160 为例的完整卸载路径与验证清单：plugin_manager 停用只摘 bundle 注册、package.json 依赖需手删、pnpm-lock 需重装重建、.dsh-market/state.json 的 installTimes 需手清，以及不带插件名前缀的配置文件（relay.json / read-receipts.json）如何靠 mtime 聚类找出。",
+      "status": "active",
+      "filename": "dsh-bundle-dsh-mobile-plugin-lockfile-state-85d94079.md",
+      "relativePath": "documents/active/dsh-bundle-dsh-mobile-plugin-lockfile-state-85d94079.md",
+      "sourcePaths": [
+        "~/.dsh/profiles/desktop/package.json",
+        "~/.dsh/profiles/desktop/pnpm-lock.yaml",
+        "~/.dsh/profiles/desktop/cordis.patch.yml",
+        "~/.dsh/profiles/desktop/.dsh-market/state.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5d535657-0976-46d6-9298-5b095cc9309e"
+      ],
+      "createdAt": "2026-12-04T15:00:09.638Z",
+      "updatedAt": "2026-12-04T15:00:09.638Z",
+      "lastAccessedAt": "2026-12-04T15:00:09.638Z",
+      "revision": 1,
+      "contentHash": "9fbc589e2d57d954ed11d45ca7aea3d555e091da96829cbe48f05321ecd8374e",
+      "sizeBytes": 5118,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "bbda035a-a2fd-4eba-acf7-4f28f5688b70",
+      "title": "dsh-mnemon 自动同步（auto backup）从未触发的根因取证：初始 graph 用 process.cwd() 读不到工作区 sync-git.json（2026-12-04）",
+      "description": "DSH/mnemon 插件自动备份调度器永不排期的根因链路与取证：初始 runtime graph 的 workspaceRoot 为 undefined→退化为 process.cwd()→读取不存在的 hash 目录→autoBackupMinutes 恒为 0；含 last-run.json 停摆、39 vs 19 档案差异、复制配置会覆盖镜像的风险警告，以及手动同步/改 storageScope/外部定时任务三种方案的代价对比。",
+      "status": "active",
+      "filename": "dsh-mnemon-auto-backup-graph-process-cwd-sync-gi-bbda035a.md",
+      "relativePath": "documents/active/dsh-mnemon-auto-backup-graph-process-cwd-sync-gi-bbda035a.md",
+      "sourcePaths": [
+        "~/.mnemon/workspaces/3338f4475d7102f92b6c8da69125c3629bede1ae4b745008727580ba0aa1baa8/state/sync-git.json",
+        "~/.mnemon/workspaces/3338f4475d7102f92b6c8da69125c3629bede1ae4b745008727580ba0aa1baa8/documents/active"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c4d957ce-0f22-4f3a-a31e-35deb822ec49"
+      ],
+      "createdAt": "2026-12-04T15:05:41.311Z",
+      "updatedAt": "2026-12-04T15:05:41.311Z",
+      "lastAccessedAt": "2026-12-04T15:05:41.311Z",
+      "revision": 1,
+      "contentHash": "9ab6693bc131642d954aa499efd89bd2bb5603a893178b941ce029f664714644",
+      "sizeBytes": 6066,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4b26067f-e63c-4bd6-9a9e-11ae39d36c81",
+      "title": "free-search 第七轮（2026-12-05）：三 key 轮换与额度确认、9 项功能全量实测、cache_search 整串 LIKE 限制根因",
+      "description": "free-search 第七轮定稿（2026-12-05）：三个 key 轮换并实测写入、Exa/Tavily/Keenable 免费额度表、9 项工具全量实测通过，以及两个新发现——cache_search 整串 LIKE 导致「有数据查不到」的根因与用法约定、research 报 fetch failed 但内容仍入缓存的分流归因口径。",
+      "status": "active",
+      "filename": "free-search-2026-12-05-key-9-cache-search-like-4b26067f.md",
+      "relativePath": "documents/active/free-search-2026-12-05-key-9-cache-search-like-4b26067f.md",
+      "sourcePaths": [
+        "~/.dsh/.credentials.yaml",
+        "~/.dsh/profiles/desktop/node_modules/dsh-free-search/lib/cache.js",
+        "~/.dsh/profiles/desktop/cordis.patch.yml"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2c965632-8cdc-4a09-a5f5-26f382935185"
+      ],
+      "createdAt": "2026-12-05T03:23:46.468Z",
+      "updatedAt": "2026-12-05T03:23:46.468Z",
+      "lastAccessedAt": "2026-12-05T03:23:46.468Z",
+      "revision": 1,
+      "contentHash": "29aad560483231a22d78eea5008d5bd11cd385882b78d1ca21212a0e2310d780",
+      "sizeBytes": 5814,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2c0015b3-9a1b-43a4-870c-825f188fbedd",
+      "title": "academic-humanizer vs blader/humanizer：学术去 AI 味 skill 选型结论与实测证据",
+      "description": "对比两个去 AI 味 agent skill（AIScientists-Dev/academic-humanizer 与 blader/humanizer）的定位、规则差异、同一摘要实测输出、检测器与中文能力局限，给出\"英文论文选 academic-humanizer\"的结论及安装路径与改造建议。",
+      "status": "active",
+      "filename": "academic-humanizer-vs-blader-humanizer-ai-skill-2c0015b3.md",
+      "relativePath": "documents/active/academic-humanizer-vs-blader-humanizer-ai-skill-2c0015b3.md",
+      "sourcePaths": [
+        "hum_ai/SKILL.md",
+        "hum_bl/SKILL.md",
+        "hum_ai/README.md",
+        "hum_bl/README.md",
+        "hum_bl/AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-4c09c24a-10c8-44ef-a117-148512d92316"
+      ],
+      "createdAt": "2026-12-05T12:27:54.219Z",
+      "updatedAt": "2026-12-05T12:27:54.219Z",
+      "lastAccessedAt": "2026-12-05T12:27:54.219Z",
+      "revision": 1,
+      "contentHash": "576268fd4419ce06433174542b68ffa52ce6c2d00b5e384bc067222d4b7b1a2e",
+      "sizeBytes": 5245,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4501fb20-ae47-4bcd-a087-6b2b524db0a9",
+      "title": "Mole (mo) 1.76.0 白名单与清理配置：TUI 语义、format 2 陷阱与本机勾选结论",
+      "description": "macOS 清理工具 Mole 1.76.0（Homebrew /opt/homebrew/bin/mo）的 whitelist TUI 语义（● = 受保护）、保存会替换内置默认清单且需保留 mole_whitelist_format=2、purge_paths 作用域限制，以及本机实测体积得出的逐项勾选建议与可直接粘贴的配置文件。",
+      "status": "active",
+      "filename": "mole-mo-1-76-0-tui-format-2-4501fb20.md",
+      "relativePath": "documents/active/mole-mo-1-76-0-tui-format-2-4501fb20.md",
+      "sourcePaths": [
+        "lib/core/base.sh",
+        "lib/clean/user.sh",
+        "bin/clean.sh",
+        "lib/clean/apps.sh",
+        "lib/optimize/diagnostics.sh"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-64ca5f91-2a24-4ecd-829b-232327d18b02"
+      ],
+      "createdAt": "2026-12-05T16:02:03.607Z",
+      "updatedAt": "2026-12-05T16:02:03.607Z",
+      "lastAccessedAt": "2026-12-05T16:11:11.311Z",
+      "revision": 1,
+      "contentHash": "6a9e0917a608c1ad43e4f2eaa8985a3da1a7120a5736818ee264e7e0f7808ed7",
+      "sizeBytes": 5973,
       "memoryBodyIds": []
     }
   ]
